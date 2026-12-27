@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML Comment Generator — Single-Line, Multi-Line &amp; Section Comments | TagScope</title>
+<meta name="description" content="Free HTML comment generator: single-line, multi-line, section banners, TODO markers and developer templates with live preview, copy and download.">
+<meta name="keywords" content="html comment generator, html comment syntax, section comment html, todo comment">
+<link rel="canonical" href="https://huain12.github.io/html-developer-tools/html-comment-generator/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1628">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef6ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HTML Comment Generator — Single-Line, Multi-Line &amp; Section Comments | TagScope">
+<meta property="og:description" content="Free HTML comment generator: single-line, multi-line, section banners, TODO markers and developer templates with live preview, copy and download.">
+<meta property="og:url" content="https://huain12.github.io/html-developer-tools/html-comment-generator/">
+<meta property="og:site_name" content="TagScope">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HTML Comment Generator — Single-Line, Multi-Line &amp; Section Comments | TagScope">
+<meta name="twitter:description" content="Free HTML comment generator: single-line, multi-line, section banners, TODO markers and developer templates with live preview, copy and download.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- GSC/Bing verification: paste meta tags here after adding the property -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HTML Comment Generator", "description": "Generate single-line, multi-line, section and banner HTML comments with templates, author and date \u2014 then wrap your code snippet.", "url": "https://huain12.github.io/html-developer-tools/html-comment-generator/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I write a comment in HTML?", "acceptedAnswer": {"@type": "Answer", "text": "Wrap your note between <!-- and -->. The browser ignores everything inside, so comments never appear on the rendered page."}}, {"@type": "Question", "name": "Can HTML comments be nested?", "acceptedAnswer": {"@type": "Answer", "text": "No. The first closing marker ends the comment, so nested comments leak text onto the page. This generator never nests markers."}}, {"@type": "Question", "name": "Why did my double hyphens disappear?", "acceptedAnswer": {"@type": "Answer", "text": "Two hyphens in a row inside a comment are invalid HTML and can end the comment early, so the generator safely collapses them."}}, {"@type": "Question", "name": "Do comments slow down my page?", "acceptedAnswer": {"@type": "Answer", "text": "Only by their byte size. Keep production comments lean or strip them during minification."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-developer-tools/"}, {"@type": "ListItem", "position": 2, "name": "HTML Comment Generator", "item": "https://huain12.github.io/html-developer-tools/html-comment-generator/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav-row">
+<a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a>
+<button id="nav-btn" class="icon-btn" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="main" id="main-nav"><a href="../html-comment-generator/">Comment</a><a href="../html-code-statistics-analyzer/">Code Statistics</a><a href="../html-css-js-extractor/">CSS JS</a><a href="../articles/">Articles</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav>
+<button id="theme-btn" class="icon-btn" aria-label="Toggle dark/light theme">🌓</button>
+</div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> › <span>HTML Comment Generator</span></nav>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<section class="hero"><h1>HTML Comment Generator</h1><p>Create single-line, multi-line, section banner and template HTML comments, add author/date, and wrap a code snippet — with live preview.</p></section>
+<div class="panel reveal"><div class="cols"><div>
+<label for="c-text">Comment text</label><textarea id="c-text" rows="3">Header section starts here</textarea>
+<label for="c-style">Comment style</label><select id="c-style">
+<option value="single">Single-line</option><option value="multi">Multi-line</option>
+<option value="section" selected>Section separator</option><option value="banner">Banner box</option>
+<option value="todo">TODO marker</option><option value="template">Developer template</option></select>
+<label for="c-template">Template (for template style)</label><select id="c-template">
+<option value="header">Section header</option><option value="footer">Section footer</option><option value="license">License note</option></select>
+<label for="c-width">Separator width: <span id="c-width-val">60</span></label>
+<input id="c-width" type="range" min="24" max="100" value="60">
+<label for="c-sep">Separator character</label><select id="c-sep"><option>=</option><option>-</option><option>*</option><option>#</option><option>~</option></select>
+<label for="c-author">Author (optional)</label><input id="c-author" type="text" placeholder="Your name">
+<label class="check"><input id="c-date" type="checkbox"> Include today's date</label>
+</div><div>
+<label for="c-snippet">HTML snippet to comment (optional)</label>
+<textarea id="c-snippet" rows="5" placeholder="&lt;header class=&quot;hero&quot;&gt;...&lt;/header&gt;"></textarea>
+<label for="c-position">Comment position</label><select id="c-position">
+<option value="above">Above snippet</option><option value="below">Below snippet</option><option value="wrap">Wrap snippet (open + close)</option></select>
+<label for="c-output">Generated comment</label><textarea id="c-output" rows="8" readonly></textarea>
+<button class="btn" id="c-copy" type="button">Copy comment</button>
+<button class="btn ghost" id="c-download" type="button">Download .html</button>
+<button class="btn ghost" id="c-reset" type="button">Reset</button>
+</div></div>
+<h3>Live preview</h3><pre class="panel" id="c-preview" style="white-space:pre-wrap"></pre></div>
+<article class="body reveal"><h2>How to comment in HTML</h2>
+<p>HTML comments use the syntax <code>&lt;!-- your note --&gt;</code>. They help you label sections, document workarounds, and temporarily disable markup. The tricky rules: never use two hyphens in a row inside a comment, and never nest comments. This free HTML comment generator handles both automatically and can produce consistent section banners for large templates. Read our guides on <a href="../articles/how-to-add-comments-in-html/">adding comments in HTML</a> and <a href="../articles/html-comment-best-practices/">comment best practices</a>, then audit the result with the <a href="../html-code-statistics-analyzer/">code statistics analyzer</a>.</p></article>
+<section class="faq reveal"><h2>Frequently Asked Questions</h2><details><summary>How do I write a comment in HTML?</summary><p>Wrap your note between &lt;!-- and --&gt;. The browser ignores everything inside, so comments never appear on the rendered page.</p></details><details><summary>Can HTML comments be nested?</summary><p>No. The first closing marker ends the comment, so nested comments leak text onto the page. This generator never nests markers.</p></details><details><summary>Why did my double hyphens disappear?</summary><p>Two hyphens in a row inside a comment are invalid HTML and can end the comment early, so the generator safely collapses them.</p></details><details><summary>Do comments slow down my page?</summary><p>Only by their byte size. Keep production comments lean or strip them during minification.</p></details></section>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="share"><strong>Share:</strong>
+<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=HTML Comment Generator — Single-Line, Multi-Line &amp; Section Comments | TagScope&url=https://huain12.github.io/html-developer-tools/html-comment-generator/">X</a>
+<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https://huain12.github.io/html-developer-tools/html-comment-generator/">Facebook</a>
+<a target="_blank" rel="noopener" href="https://wa.me/?text=HTML Comment Generator — Single-Line, Multi-Line &amp; Section Comments | TagScope%20https://huain12.github.io/html-developer-tools/html-comment-generator/">WhatsApp</a>
+<button id="copy-link" type="button">Copy link</button></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a><p>Free HTML developer utility tools. Everything runs locally in your browser — your code is never uploaded.</p></div>
+<div><h3>Tools</h3><a href="../html-comment-generator/">HTML Comment Generator</a><a href="../html-code-statistics-analyzer/">HTML Code Statistics Analyzer</a><a href="../html-css-js-extractor/">HTML CSS JS Extractor</a></div>
+<div><h3>Site</h3><a href="../articles/">Articles</a><a href="../about/">About</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../contact/">Contact</a></div>
+<div><h3>Project</h3><a href="https://github.com/huain12/html-developer-tools" target="_blank" rel="noopener">GitHub Repository</a><a href="https://github.com/huain12" target="_blank" rel="noopener">GitHub Profile</a></div>
+</div><div class="wrap"><p>© 2026 TagScope. Built with pure HTML, CSS and vanilla JavaScript.</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/ads.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML File Size Optimization: Measure Before You Minify | TagScope</title>
+<meta name="description" content="Measure HTML size in bytes and KB, find inline CSS and JavaScript weight, and decide what to extract or minify first.">
+<meta name="keywords" content="html file size, reduce html size, html optimization">
+<link rel="canonical" href="https://huain12.github.io/html-developer-tools/articles/html-file-size-optimization/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1628">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef6ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HTML File Size Optimization: Measure Before You Minify | TagScope">
+<meta property="og:description" content="Measure HTML size in bytes and KB, find inline CSS and JavaScript weight, and decide what to extract or minify first.">
+<meta property="og:url" content="https://huain12.github.io/html-developer-tools/articles/html-file-size-optimization/">
+<meta property="og:site_name" content="TagScope">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HTML File Size Optimization: Measure Before You Minify | TagScope">
+<meta name="twitter:description" content="Measure HTML size in bytes and KB, find inline CSS and JavaScript weight, and decide what to extract or minify first.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- GSC/Bing verification: paste meta tags here after adding the property -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "HTML File Size Optimization: Measure Before You Minify", "description": "Measure HTML size in bytes and KB, find inline CSS and JavaScript weight, and decide what to extract or minify first.", "author": {"@type": "Organization", "name": "TagScope Team"}, "publisher": {"@type": "Organization", "name": "TagScope"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://huain12.github.io/html-developer-tools/articles/html-file-size-optimization/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good HTML file size?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single target, but lean markup under roughly 100 KB before compression is a healthy sign for most pages."}}, {"@type": "Question", "name": "Does gzip make size irrelevant?", "acceptedAnswer": {"@type": "Answer", "text": "Compression helps a lot, yet smaller source still parses and renders faster."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-developer-tools/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://huain12.github.io/html-developer-tools/articles/"}, {"@type": "ListItem", "position": 3, "name": "HTML File Size Optimization: Measure Before You Minify", "item": "https://huain12.github.io/html-developer-tools/articles/html-file-size-optimization/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav-row">
+<a class="logo" href="../../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a>
+<button id="nav-btn" class="icon-btn" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="main" id="main-nav"><a href="../../html-comment-generator/">Comment</a><a href="../../html-code-statistics-analyzer/">Code Statistics</a><a href="../../html-css-js-extractor/">CSS JS</a><a href="../../articles/">Articles</a><a href="../../about/">About</a><a href="../../contact/">Contact</a></nav>
+<button id="theme-btn" class="icon-btn" aria-label="Toggle dark/light theme">🌓</button>
+</div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a> › <a href="../../articles/">Articles</a> › <span>HTML File Size Optimization: Measure Before You Minify</span></nav>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<article class="body"><h1>HTML File Size Optimization: Measure Before You Minify</h1>
+<p class="meta">By TagScope Team · Published 2026-12-28 · Updated 2026-12-28 · Keywords: html file size, reduce html size, html optimization</p>
+<p><strong>Measure HTML size in bytes and KB, find inline CSS and JavaScript weight, and decide what to extract or minify first.</strong></p><h2>Measure first</h2><p>Optimization without numbers is guessing. Start by checking total bytes, line count, and how much of the file is inline CSS and JavaScript versus actual content.</p><h2>Inline code is hidden weight</h2><p>A page can look small while carrying 80 KB of embedded styles and scripts. Those bytes block caching: external files are downloaded once, inline code is re-downloaded with every page.</p><h2>Extract, then cache</h2><p>Moving embedded CSS and JS into separate files lets browsers cache them across pages. The <a href="../../html-css-js-extractor/">HTML CSS JS Extractor</a> separates them for you and packages the result as a ZIP.</p><h2>Then minify</h2><p>After extraction, minify HTML, CSS and JS, remove comments, and re-measure. Compare before and after with the <a href="../../html-code-statistics-analyzer/">statistics analyzer</a> so the improvement is proven, not assumed.</p>
+<h2>Try the free tools</h2><p>Put this into practice with the <a href="../../html-comment-generator/">HTML Comment Generator</a>, <a href="../../html-code-statistics-analyzer/">Code Statistics Analyzer</a> and <a href="../../html-css-js-extractor/">CSS JS Extractor</a> — all free and running locally in your browser.</p></article>
+<section class="faq reveal"><h2>Frequently Asked Questions</h2><details><summary>What is a good HTML file size?</summary><p>There is no single target, but lean markup under roughly 100 KB before compression is a healthy sign for most pages.</p></details><details><summary>Does gzip make size irrelevant?</summary><p>Compression helps a lot, yet smaller source still parses and renders faster.</p></details></section>
+<h2 class="reveal">Related articles</h2><div class="grid"><div class="card reveal" data-search="How to Extract CSS from an HTML File extract css from html separate css from html inline css to external"><h3><a href="../../articles/extract-css-from-html/">How to Extract CSS from an HTML File</a></h3><p>Extract embedded CSS from style tags, separate external stylesheet links, and turn inline styles into a clean external CSS file.</p><a class="btn ghost" href="../../articles/extract-css-from-html/">Read article</a></div><div class="card reveal" data-search="How to Extract JavaScript from HTML Safely extract javascript from html separate js from html inline javascript external file"><h3><a href="../../articles/extract-javascript-from-html/">How to Extract JavaScript from HTML Safely</a></h3><p>Separate inline scripts from HTML, list external JS files, and avoid breaking execution order when you move code to external files.</p><a class="btn ghost" href="../../articles/extract-javascript-from-html/">Read article</a></div><div class="card reveal" data-search="Inline CSS vs External CSS: Which Should You Use? inline css vs external css embedded css css best practices"><h3><a href="../../articles/inline-css-vs-external-css/">Inline CSS vs External CSS: Which Should You Use?</a></h3><p>Compare inline, embedded and external CSS for performance, caching, maintainability and SEO, with a practical decision guide.</p><a class="btn ghost" href="../../articles/inline-css-vs-external-css/">Read article</a></div></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="share"><strong>Share:</strong>
+<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=HTML File Size Optimization: Measure Before You Minify | TagScope&url=https://huain12.github.io/html-developer-tools/articles/html-file-size-optimization/">X</a>
+<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https://huain12.github.io/html-developer-tools/articles/html-file-size-optimization/">Facebook</a>
+<a target="_blank" rel="noopener" href="https://wa.me/?text=HTML File Size Optimization: Measure Before You Minify | TagScope%20https://huain12.github.io/html-developer-tools/articles/html-file-size-optimization/">WhatsApp</a>
+<button id="copy-link" type="button">Copy link</button></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><a class="logo" href="../../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a><p>Free HTML developer utility tools. Everything runs locally in your browser — your code is never uploaded.</p></div>
+<div><h3>Tools</h3><a href="../../html-comment-generator/">HTML Comment Generator</a><a href="../../html-code-statistics-analyzer/">HTML Code Statistics Analyzer</a><a href="../../html-css-js-extractor/">HTML CSS JS Extractor</a></div>
+<div><h3>Site</h3><a href="../../articles/">Articles</a><a href="../../about/">About</a><a href="../../privacy-policy/">Privacy Policy</a><a href="../../terms/">Terms</a><a href="../../contact/">Contact</a></div>
+<div><h3>Project</h3><a href="https://github.com/huain12/html-developer-tools" target="_blank" rel="noopener">GitHub Repository</a><a href="https://github.com/huain12" target="_blank" rel="noopener">GitHub Profile</a></div>
+</div><div class="wrap"><p>© 2026 TagScope. Built with pure HTML, CSS and vanilla JavaScript.</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/ads.js"></script>
+</body>
+</html>

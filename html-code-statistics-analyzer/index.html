@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML Code Statistics Analyzer — Count Tags, Attributes, IDs &amp; Size | TagScope</title>
+<meta name="description" content="Analyze HTML code locally: count tags, attributes, IDs, classes, words, bytes and inline CSS/JS. Export the report as text or JSON.">
+<meta name="keywords" content="html code statistics, count html tags, html analyzer, duplicate id checker, html file size">
+<link rel="canonical" href="https://huain12.github.io/html-developer-tools/html-code-statistics-analyzer/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1628">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef6ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HTML Code Statistics Analyzer — Count Tags, Attributes, IDs &amp; Size | TagScope">
+<meta property="og:description" content="Analyze HTML code locally: count tags, attributes, IDs, classes, words, bytes and inline CSS/JS. Export the report as text or JSON.">
+<meta property="og:url" content="https://huain12.github.io/html-developer-tools/html-code-statistics-analyzer/">
+<meta property="og:site_name" content="TagScope">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HTML Code Statistics Analyzer — Count Tags, Attributes, IDs &amp; Size | TagScope">
+<meta name="twitter:description" content="Analyze HTML code locally: count tags, attributes, IDs, classes, words, bytes and inline CSS/JS. Export the report as text or JSON.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- GSC/Bing verification: paste meta tags here after adding the property -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HTML Code Statistics Analyzer", "description": "Paste HTML and instantly count tags, attributes, IDs, classes, words, inline CSS/JS and file size. Export the full report.", "url": "https://huain12.github.io/html-developer-tools/html-code-statistics-analyzer/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the analyzer count?", "acceptedAnswer": {"@type": "Answer", "text": "Opening, closing, void and self-closing tags, unique tag types, attributes, IDs, classes, comments, visible words, characters, bytes, lines, and inline CSS/JavaScript size."}}, {"@type": "Question", "name": "Is my code uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Analysis runs entirely in your browser with vanilla JavaScript; nothing leaves your device."}}, {"@type": "Question", "name": "Why don't opening and closing tags balance?", "acceptedAnswer": {"@type": "Answer", "text": "Optional-close elements like p and li, or genuinely unclosed tags. The report explains the difference so you can investigate."}}, {"@type": "Question", "name": "Can I export the report?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 copy it, download a text report, or download the full statistics as JSON."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-developer-tools/"}, {"@type": "ListItem", "position": 2, "name": "HTML Code Statistics Analyzer", "item": "https://huain12.github.io/html-developer-tools/html-code-statistics-analyzer/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav-row">
+<a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a>
+<button id="nav-btn" class="icon-btn" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="main" id="main-nav"><a href="../html-comment-generator/">Comment</a><a href="../html-code-statistics-analyzer/">Code Statistics</a><a href="../html-css-js-extractor/">CSS JS</a><a href="../articles/">Articles</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav>
+<button id="theme-btn" class="icon-btn" aria-label="Toggle dark/light theme">🌓</button>
+</div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> › <span>HTML Code Statistics Analyzer</span></nav>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<section class="hero"><h1>HTML Code Statistics Analyzer</h1><p>Paste any HTML document to count tags, attributes, IDs, classes, words and inline CSS/JS weight — with a dashboard and exportable report.</p></section>
+<div class="panel reveal">
+<label for="s-input">Paste your HTML code</label>
+<textarea id="s-input" rows="12" placeholder="&lt;!DOCTYPE html&gt;..."></textarea>
+<button class="btn ghost" id="s-sample" type="button">Load sample</button>
+<button class="btn ghost" id="s-clear" type="button">Clear</button>
+<div class="stat-grid" id="s-cards"></div>
+<div class="cols"><div><h3>Top tags</h3><ul id="s-top"></ul></div>
+<div><h3>Health note</h3><p class="note" id="s-note"></p></div></div>
+<label for="s-report">Full report</label><textarea id="s-report" rows="10" readonly></textarea>
+<button class="btn" id="s-copy" type="button">Copy report</button>
+<button class="btn ghost" id="s-download" type="button">Download report (.txt)</button>
+<button class="btn ghost" id="s-json" type="button">Download JSON</button></div>
+<article class="body reveal"><h2>Audit HTML with real numbers</h2>
+<p>Before refactoring, measure. This analyzer separates opening, closing, void and self-closing tags, finds duplicate IDs, and weighs inline CSS and JavaScript so you know what to extract first. Pair it with the <a href="../html-css-js-extractor/">CSS JS extractor</a> to act on the findings, and read our <a href="../articles/html-code-audit-checklist/">HTML audit checklist</a> and <a href="../articles/count-html-tags-in-a-page/">tag counting guide</a>.</p></article>
+<section class="faq reveal"><h2>Frequently Asked Questions</h2><details><summary>What does the analyzer count?</summary><p>Opening, closing, void and self-closing tags, unique tag types, attributes, IDs, classes, comments, visible words, characters, bytes, lines, and inline CSS/JavaScript size.</p></details><details><summary>Is my code uploaded anywhere?</summary><p>No. Analysis runs entirely in your browser with vanilla JavaScript; nothing leaves your device.</p></details><details><summary>Why don&#x27;t opening and closing tags balance?</summary><p>Optional-close elements like p and li, or genuinely unclosed tags. The report explains the difference so you can investigate.</p></details><details><summary>Can I export the report?</summary><p>Yes — copy it, download a text report, or download the full statistics as JSON.</p></details></section>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="share"><strong>Share:</strong>
+<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=HTML Code Statistics Analyzer — Count Tags, Attributes, IDs &amp; Size | TagScope&url=https://huain12.github.io/html-developer-tools/html-code-statistics-analyzer/">X</a>
+<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https://huain12.github.io/html-developer-tools/html-code-statistics-analyzer/">Facebook</a>
+<a target="_blank" rel="noopener" href="https://wa.me/?text=HTML Code Statistics Analyzer — Count Tags, Attributes, IDs &amp; Size | TagScope%20https://huain12.github.io/html-developer-tools/html-code-statistics-analyzer/">WhatsApp</a>
+<button id="copy-link" type="button">Copy link</button></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a><p>Free HTML developer utility tools. Everything runs locally in your browser — your code is never uploaded.</p></div>
+<div><h3>Tools</h3><a href="../html-comment-generator/">HTML Comment Generator</a><a href="../html-code-statistics-analyzer/">HTML Code Statistics Analyzer</a><a href="../html-css-js-extractor/">HTML CSS JS Extractor</a></div>
+<div><h3>Site</h3><a href="../articles/">Articles</a><a href="../about/">About</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../contact/">Contact</a></div>
+<div><h3>Project</h3><a href="https://github.com/huain12/html-developer-tools" target="_blank" rel="noopener">GitHub Repository</a><a href="https://github.com/huain12" target="_blank" rel="noopener">GitHub Profile</a></div>
+</div><div class="wrap"><p>© 2026 TagScope. Built with pure HTML, CSS and vanilla JavaScript.</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/ads.js"></script>
+</body>
+</html>

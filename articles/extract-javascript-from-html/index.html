@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Extract JavaScript from HTML Safely | TagScope</title>
+<meta name="description" content="Separate inline scripts from HTML, list external JS files, and avoid breaking execution order when you move code to external files.">
+<meta name="keywords" content="extract javascript from html, separate js from html, inline javascript external file">
+<link rel="canonical" href="https://huain12.github.io/html-developer-tools/articles/extract-javascript-from-html/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1628">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef6ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How to Extract JavaScript from HTML Safely | TagScope">
+<meta property="og:description" content="Separate inline scripts from HTML, list external JS files, and avoid breaking execution order when you move code to external files.">
+<meta property="og:url" content="https://huain12.github.io/html-developer-tools/articles/extract-javascript-from-html/">
+<meta property="og:site_name" content="TagScope">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How to Extract JavaScript from HTML Safely | TagScope">
+<meta name="twitter:description" content="Separate inline scripts from HTML, list external JS files, and avoid breaking execution order when you move code to external files.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- GSC/Bing verification: paste meta tags here after adding the property -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Extract JavaScript from HTML Safely", "description": "Separate inline scripts from HTML, list external JS files, and avoid breaking execution order when you move code to external files.", "author": {"@type": "Organization", "name": "TagScope Team"}, "publisher": {"@type": "Organization", "name": "TagScope"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://huain12.github.io/html-developer-tools/articles/extract-javascript-from-html/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should scripts go in head or body end?", "acceptedAnswer": {"@type": "Answer", "text": "External scripts with defer in the head, or classic scripts at the end of body, both avoid blocking rendering."}}, {"@type": "Question", "name": "Does extracting JS improve speed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 external files are cached across pages and can load in parallel."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-developer-tools/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://huain12.github.io/html-developer-tools/articles/"}, {"@type": "ListItem", "position": 3, "name": "How to Extract JavaScript from HTML Safely", "item": "https://huain12.github.io/html-developer-tools/articles/extract-javascript-from-html/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav-row">
+<a class="logo" href="../../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a>
+<button id="nav-btn" class="icon-btn" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="main" id="main-nav"><a href="../../html-comment-generator/">Comment</a><a href="../../html-code-statistics-analyzer/">Code Statistics</a><a href="../../html-css-js-extractor/">CSS JS</a><a href="../../articles/">Articles</a><a href="../../about/">About</a><a href="../../contact/">Contact</a></nav>
+<button id="theme-btn" class="icon-btn" aria-label="Toggle dark/light theme">🌓</button>
+</div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a> › <a href="../../articles/">Articles</a> › <span>How to Extract JavaScript from HTML Safely</span></nav>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<article class="body"><h1>How to Extract JavaScript from HTML Safely</h1>
+<p class="meta">By TagScope Team · Published 2026-12-28 · Updated 2026-12-28 · Keywords: extract javascript from html, separate js from html, inline javascript external file</p>
+<p><strong>Separate inline scripts from HTML, list external JS files, and avoid breaking execution order when you move code to external files.</strong></p><h2>Inline versus external scripts</h2><p>Inline scripts run where they appear in the document; external files can be deferred or loaded asynchronously. Moving code changes timing, so extraction is step one — testing is step two.</p><h2>Preserve order</h2><p>Scripts often depend on earlier scripts. Extract them in document order into a single file, or keep the same sequence of external tags, so dependencies still resolve.</p><h2>Watch for document.write</h2><p>Legacy inline scripts using document.write cannot simply move to deferred external files. Search the extracted code for it before refactoring.</p><h2>Use the extractor</h2><p>Paste the document into the <a href="../../html-css-js-extractor/">HTML CSS JS Extractor</a> to get inline JS, external script URLs, and cleaned HTML in separate panels, ready to download.</p>
+<h2>Try the free tools</h2><p>Put this into practice with the <a href="../../html-comment-generator/">HTML Comment Generator</a>, <a href="../../html-code-statistics-analyzer/">Code Statistics Analyzer</a> and <a href="../../html-css-js-extractor/">CSS JS Extractor</a> — all free and running locally in your browser.</p></article>
+<section class="faq reveal"><h2>Frequently Asked Questions</h2><details><summary>Should scripts go in head or body end?</summary><p>External scripts with defer in the head, or classic scripts at the end of body, both avoid blocking rendering.</p></details><details><summary>Does extracting JS improve speed?</summary><p>Yes — external files are cached across pages and can load in parallel.</p></details></section>
+<h2 class="reveal">Related articles</h2><div class="grid"><div class="card reveal" data-search="Inline CSS vs External CSS: Which Should You Use? inline css vs external css embedded css css best practices"><h3><a href="../../articles/inline-css-vs-external-css/">Inline CSS vs External CSS: Which Should You Use?</a></h3><p>Compare inline, embedded and external CSS for performance, caching, maintainability and SEO, with a practical decision guide.</p><a class="btn ghost" href="../../articles/inline-css-vs-external-css/">Read article</a></div><div class="card reveal" data-search="Duplicate IDs in HTML: Why They Break Pages and How to Fix Them duplicate id html html id unique fix duplicate ids"><h3><a href="../../articles/duplicate-id-html-fix/">Duplicate IDs in HTML: Why They Break Pages and How to Fix Them</a></h3><p>Duplicate id attributes break anchors, labels and JavaScript. Learn how to detect duplicates and rename them safely.</p><a class="btn ghost" href="../../articles/duplicate-id-html-fix/">Read article</a></div><div class="card reveal" data-search="HTML Code Audit Checklist for Developers html audit html code checklist website code audit"><h3><a href="../../articles/html-code-audit-checklist/">HTML Code Audit Checklist for Developers</a></h3><p>A practical HTML audit checklist: tag balance, duplicate IDs, inline code weight, comments, semantics and file size.</p><a class="btn ghost" href="../../articles/html-code-audit-checklist/">Read article</a></div></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="share"><strong>Share:</strong>
+<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=How to Extract JavaScript from HTML Safely | TagScope&url=https://huain12.github.io/html-developer-tools/articles/extract-javascript-from-html/">X</a>
+<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https://huain12.github.io/html-developer-tools/articles/extract-javascript-from-html/">Facebook</a>
+<a target="_blank" rel="noopener" href="https://wa.me/?text=How to Extract JavaScript from HTML Safely | TagScope%20https://huain12.github.io/html-developer-tools/articles/extract-javascript-from-html/">WhatsApp</a>
+<button id="copy-link" type="button">Copy link</button></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><a class="logo" href="../../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a><p>Free HTML developer utility tools. Everything runs locally in your browser — your code is never uploaded.</p></div>
+<div><h3>Tools</h3><a href="../../html-comment-generator/">HTML Comment Generator</a><a href="../../html-code-statistics-analyzer/">HTML Code Statistics Analyzer</a><a href="../../html-css-js-extractor/">HTML CSS JS Extractor</a></div>
+<div><h3>Site</h3><a href="../../articles/">Articles</a><a href="../../about/">About</a><a href="../../privacy-policy/">Privacy Policy</a><a href="../../terms/">Terms</a><a href="../../contact/">Contact</a></div>
+<div><h3>Project</h3><a href="https://github.com/huain12/html-developer-tools" target="_blank" rel="noopener">GitHub Repository</a><a href="https://github.com/huain12" target="_blank" rel="noopener">GitHub Profile</a></div>
+</div><div class="wrap"><p>© 2026 TagScope. Built with pure HTML, CSS and vanilla JavaScript.</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/ads.js"></script>
+</body>
+</html>

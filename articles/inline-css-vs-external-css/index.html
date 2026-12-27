@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inline CSS vs External CSS: Which Should You Use? | TagScope</title>
+<meta name="description" content="Compare inline, embedded and external CSS for performance, caching, maintainability and SEO, with a practical decision guide.">
+<meta name="keywords" content="inline css vs external css, embedded css, css best practices">
+<link rel="canonical" href="https://huain12.github.io/html-developer-tools/articles/inline-css-vs-external-css/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1628">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef6ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inline CSS vs External CSS: Which Should You Use? | TagScope">
+<meta property="og:description" content="Compare inline, embedded and external CSS for performance, caching, maintainability and SEO, with a practical decision guide.">
+<meta property="og:url" content="https://huain12.github.io/html-developer-tools/articles/inline-css-vs-external-css/">
+<meta property="og:site_name" content="TagScope">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Inline CSS vs External CSS: Which Should You Use? | TagScope">
+<meta name="twitter:description" content="Compare inline, embedded and external CSS for performance, caching, maintainability and SEO, with a practical decision guide.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+<!-- GSC/Bing verification: paste meta tags here after adding the property -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Inline CSS vs External CSS: Which Should You Use?", "description": "Compare inline, embedded and external CSS for performance, caching, maintainability and SEO, with a practical decision guide.", "author": {"@type": "Organization", "name": "TagScope Team"}, "publisher": {"@type": "Organization", "name": "TagScope"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://huain12.github.io/html-developer-tools/articles/inline-css-vs-external-css/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is inline CSS bad for SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly, but heavy inline styling increases page weight, which can hurt performance signals."}}, {"@type": "Question", "name": "When is embedded CSS a good choice?", "acceptedAnswer": {"@type": "Answer", "text": "Critical above-the-fold styles on a landing page, or HTML email templates."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-developer-tools/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://huain12.github.io/html-developer-tools/articles/"}, {"@type": "ListItem", "position": 3, "name": "Inline CSS vs External CSS: Which Should You Use?", "item": "https://huain12.github.io/html-developer-tools/articles/inline-css-vs-external-css/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav-row">
+<a class="logo" href="../../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a>
+<button id="nav-btn" class="icon-btn" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="main" id="main-nav"><a href="../../html-comment-generator/">Comment</a><a href="../../html-code-statistics-analyzer/">Code Statistics</a><a href="../../html-css-js-extractor/">CSS JS</a><a href="../../articles/">Articles</a><a href="../../about/">About</a><a href="../../contact/">Contact</a></nav>
+<button id="theme-btn" class="icon-btn" aria-label="Toggle dark/light theme">🌓</button>
+</div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../">Home</a> › <a href="../../articles/">Articles</a> › <span>Inline CSS vs External CSS: Which Should You Use?</span></nav>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<article class="body"><h1>Inline CSS vs External CSS: Which Should You Use?</h1>
+<p class="meta">By TagScope Team · Published 2026-12-28 · Updated 2026-12-28 · Keywords: inline css vs external css, embedded css, css best practices</p>
+<p><strong>Compare inline, embedded and external CSS for performance, caching, maintainability and SEO, with a practical decision guide.</strong></p><h2>The three ways to add CSS</h2><p>Inline styles sit in a style attribute, embedded CSS lives in a style block, and external CSS is a separate file linked from the head. All three are valid; they suit different situations.</p><h2>Performance and caching</h2><p>External CSS wins for multi-page sites because browsers cache it. Embedded CSS avoids an extra request, which can help a single landing page. Inline styles bloat every element and cannot be cached at all.</p><h2>Maintainability</h2><p>External files keep design in one place. Embedded blocks are fine for page-specific tweaks. Inline styles are hardest to override and should be reserved for truly one-off values, often set by JavaScript.</p><h2>Measure your mix</h2><p>The <a href="../../html-code-statistics-analyzer/">statistics analyzer</a> counts style blocks, style attributes and inline CSS bytes so you can see exactly how your page is built.</p>
+<h2>Try the free tools</h2><p>Put this into practice with the <a href="../../html-comment-generator/">HTML Comment Generator</a>, <a href="../../html-code-statistics-analyzer/">Code Statistics Analyzer</a> and <a href="../../html-css-js-extractor/">CSS JS Extractor</a> — all free and running locally in your browser.</p></article>
+<section class="faq reveal"><h2>Frequently Asked Questions</h2><details><summary>Is inline CSS bad for SEO?</summary><p>Not directly, but heavy inline styling increases page weight, which can hurt performance signals.</p></details><details><summary>When is embedded CSS a good choice?</summary><p>Critical above-the-fold styles on a landing page, or HTML email templates.</p></details></section>
+<h2 class="reveal">Related articles</h2><div class="grid"><div class="card reveal" data-search="Duplicate IDs in HTML: Why They Break Pages and How to Fix Them duplicate id html html id unique fix duplicate ids"><h3><a href="../../articles/duplicate-id-html-fix/">Duplicate IDs in HTML: Why They Break Pages and How to Fix Them</a></h3><p>Duplicate id attributes break anchors, labels and JavaScript. Learn how to detect duplicates and rename them safely.</p><a class="btn ghost" href="../../articles/duplicate-id-html-fix/">Read article</a></div><div class="card reveal" data-search="HTML Code Audit Checklist for Developers html audit html code checklist website code audit"><h3><a href="../../articles/html-code-audit-checklist/">HTML Code Audit Checklist for Developers</a></h3><p>A practical HTML audit checklist: tag balance, duplicate IDs, inline code weight, comments, semantics and file size.</p><a class="btn ghost" href="../../articles/html-code-audit-checklist/">Read article</a></div><div class="card reveal" data-search="How to Separate HTML, CSS and JavaScript into Files separate html css javascript split html file external css js files"><h3><a href="../../articles/separate-html-css-js-files/">How to Separate HTML, CSS and JavaScript into Files</a></h3><p>Step-by-step guide to splitting a single HTML file into index.html, styles.css and script.js, with linking and testing tips.</p><a class="btn ghost" href="../../articles/separate-html-css-js-files/">Read article</a></div></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="share"><strong>Share:</strong>
+<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Inline CSS vs External CSS: Which Should You Use? | TagScope&url=https://huain12.github.io/html-developer-tools/articles/inline-css-vs-external-css/">X</a>
+<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https://huain12.github.io/html-developer-tools/articles/inline-css-vs-external-css/">Facebook</a>
+<a target="_blank" rel="noopener" href="https://wa.me/?text=Inline CSS vs External CSS: Which Should You Use? | TagScope%20https://huain12.github.io/html-developer-tools/articles/inline-css-vs-external-css/">WhatsApp</a>
+<button id="copy-link" type="button">Copy link</button></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><a class="logo" href="../../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a><p>Free HTML developer utility tools. Everything runs locally in your browser — your code is never uploaded.</p></div>
+<div><h3>Tools</h3><a href="../../html-comment-generator/">HTML Comment Generator</a><a href="../../html-code-statistics-analyzer/">HTML Code Statistics Analyzer</a><a href="../../html-css-js-extractor/">HTML CSS JS Extractor</a></div>
+<div><h3>Site</h3><a href="../../articles/">Articles</a><a href="../../about/">About</a><a href="../../privacy-policy/">Privacy Policy</a><a href="../../terms/">Terms</a><a href="../../contact/">Contact</a></div>
+<div><h3>Project</h3><a href="https://github.com/huain12/html-developer-tools" target="_blank" rel="noopener">GitHub Repository</a><a href="https://github.com/huain12" target="_blank" rel="noopener">GitHub Profile</a></div>
+</div><div class="wrap"><p>© 2026 TagScope. Built with pure HTML, CSS and vanilla JavaScript.</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="../../assets/app.js"></script>
+<script src="../../assets/tools.js"></script>
+<script src="../../assets/ads.js"></script>
+</body>
+</html>

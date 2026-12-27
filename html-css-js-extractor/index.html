@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML CSS JS Extractor — Extract Embedded CSS &amp; JavaScript, ZIP Download | TagScope</title>
+<meta name="description" content="Extract embedded CSS and JavaScript from HTML, list external stylesheet/script references, and download separated files or a complete ZIP — free and local.">
+<meta name="keywords" content="extract css from html, extract javascript from html, html css js extractor, separate css js">
+<link rel="canonical" href="https://huain12.github.io/html-developer-tools/html-css-js-extractor/">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1628">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#eef6ff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HTML CSS JS Extractor — Extract Embedded CSS &amp; JavaScript, ZIP Download | TagScope">
+<meta property="og:description" content="Extract embedded CSS and JavaScript from HTML, list external stylesheet/script references, and download separated files or a complete ZIP — free and local.">
+<meta property="og:url" content="https://huain12.github.io/html-developer-tools/html-css-js-extractor/">
+<meta property="og:site_name" content="TagScope">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HTML CSS JS Extractor — Extract Embedded CSS &amp; JavaScript, ZIP Download | TagScope">
+<meta name="twitter:description" content="Extract embedded CSS and JavaScript from HTML, list external stylesheet/script references, and download separated files or a complete ZIP — free and local.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- GSC/Bing verification: paste meta tags here after adding the property -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HTML CSS JS Extractor", "description": "Extract embedded CSS and JavaScript from any HTML document, list external files, and download everything as a ZIP.", "url": "https://huain12.github.io/html-developer-tools/html-css-js-extractor/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What exactly gets extracted?", "acceptedAnswer": {"@type": "Answer", "text": "Embedded CSS from style tags, inline JavaScript from script tags without src, external CSS/JS references listed separately, and the cleaned HTML with those blocks removed."}}, {"@type": "Question", "name": "Can I download a ZIP?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The ZIP contains index.html, styles.css, script.js and external-references.txt, generated locally in your browser."}}, {"@type": "Question", "name": "What if there is no embedded CSS or JS?", "acceptedAnswer": {"@type": "Answer", "text": "The panels say so plainly, downloads contain a short explanatory comment, and external references are still listed."}}, {"@type": "Question", "name": "Will extraction break my page?", "acceptedAnswer": {"@type": "Answer", "text": "Order is preserved, but always test after linking the extracted files \u2014 script timing can change when code moves external."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/html-developer-tools/"}, {"@type": "ListItem", "position": 2, "name": "HTML CSS JS Extractor", "item": "https://huain12.github.io/html-developer-tools/html-css-js-extractor/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav-row">
+<a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a>
+<button id="nav-btn" class="icon-btn" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="main" id="main-nav"><a href="../html-comment-generator/">Comment</a><a href="../html-code-statistics-analyzer/">Code Statistics</a><a href="../html-css-js-extractor/">CSS JS</a><a href="../articles/">Articles</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav>
+<button id="theme-btn" class="icon-btn" aria-label="Toggle dark/light theme">🌓</button>
+</div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> › <span>HTML CSS JS Extractor</span></nav>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<section class="hero"><h1>HTML CSS JS Extractor</h1><p>Paste a complete HTML document to extract embedded CSS and JavaScript, list external files, and download clean separated files or a ZIP.</p></section>
+<div class="panel reveal">
+<label for="x-input">Paste complete HTML document</label>
+<textarea id="x-input" rows="12" placeholder="&lt;!DOCTYPE html&gt;&lt;html&gt;...&lt;/html&gt;"></textarea>
+<button class="btn ghost" id="x-sample" type="button">Load sample</button>
+<button class="btn ghost" id="x-clear" type="button">Clear</button>
+<p class="note" id="x-stats" role="status"></p>
+<div class="cols"><div>
+<label for="x-html">Cleaned HTML</label><textarea id="x-html" rows="10" readonly></textarea>
+<button class="btn" id="x-copy-html" type="button">Copy HTML</button>
+<button class="btn ghost" id="x-dl-html" type="button">Download index.html</button>
+<label for="x-css">Extracted CSS</label><textarea id="x-css" rows="8" readonly></textarea>
+<p class="note" id="x-empty-css">No embedded CSS found in style tags.</p>
+<button class="btn" id="x-copy-css" type="button">Copy CSS</button>
+<button class="btn ghost" id="x-dl-css" type="button">Download styles.css</button>
+</div><div>
+<label for="x-js">Extracted JavaScript</label><textarea id="x-js" rows="10" readonly></textarea>
+<p class="note" id="x-empty-js">No inline JavaScript found.</p>
+<button class="btn" id="x-copy-js" type="button">Copy JS</button>
+<button class="btn ghost" id="x-dl-js" type="button">Download script.js</button>
+<label for="x-ext">External references</label><textarea id="x-ext" rows="6" readonly></textarea>
+<button class="btn" id="x-copy-ext" type="button">Copy references</button>
+</div></div>
+<button class="btn" id="x-dl-zip" type="button">⬇ Download complete ZIP</button></div>
+<article class="body reveal"><h2>Separate HTML, CSS and JavaScript properly</h2>
+<p>External CSS and JS files are cached by browsers, edited independently, and easier to debug than code buried in a single document. This extractor preserves block order, keeps external references visible, and packages everything as a ZIP. Follow the full walkthrough in <a href="../articles/separate-html-css-js-files/">separating HTML, CSS and JavaScript</a>, or read <a href="../articles/extract-css-from-html/">extracting CSS</a> and <a href="../articles/extract-javascript-from-html/">extracting JavaScript</a> guides.</p></article>
+<section class="faq reveal"><h2>Frequently Asked Questions</h2><details><summary>What exactly gets extracted?</summary><p>Embedded CSS from style tags, inline JavaScript from script tags without src, external CSS/JS references listed separately, and the cleaned HTML with those blocks removed.</p></details><details><summary>Can I download a ZIP?</summary><p>Yes. The ZIP contains index.html, styles.css, script.js and external-references.txt, generated locally in your browser.</p></details><details><summary>What if there is no embedded CSS or JS?</summary><p>The panels say so plainly, downloads contain a short explanatory comment, and external references are still listed.</p></details><details><summary>Will extraction break my page?</summary><p>Order is preserved, but always test after linking the extracted files — script timing can change when code moves external.</p></details></section>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+<div class="share"><strong>Share:</strong>
+<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=HTML CSS JS Extractor — Extract Embedded CSS &amp; JavaScript, ZIP Download | TagScope&url=https://huain12.github.io/html-developer-tools/html-css-js-extractor/">X</a>
+<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https://huain12.github.io/html-developer-tools/html-css-js-extractor/">Facebook</a>
+<a target="_blank" rel="noopener" href="https://wa.me/?text=HTML CSS JS Extractor — Extract Embedded CSS &amp; JavaScript, ZIP Download | TagScope%20https://huain12.github.io/html-developer-tools/html-css-js-extractor/">WhatsApp</a>
+<button id="copy-link" type="button">Copy link</button></div>
+<div class="ad-slot" data-ad-slot data-ad-size="468x60" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot data-ad-size="300x250" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap cols">
+<div><a class="logo" href="../"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#0e1f3a"/><path d="M22 20 L12 32 L22 44" stroke="#38bdf8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M42 20 L52 32 L42 44" stroke="#34d399" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#fbbf24"/></svg>TagScope</a><p>Free HTML developer utility tools. Everything runs locally in your browser — your code is never uploaded.</p></div>
+<div><h3>Tools</h3><a href="../html-comment-generator/">HTML Comment Generator</a><a href="../html-code-statistics-analyzer/">HTML Code Statistics Analyzer</a><a href="../html-css-js-extractor/">HTML CSS JS Extractor</a></div>
+<div><h3>Site</h3><a href="../articles/">Articles</a><a href="../about/">About</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../contact/">Contact</a></div>
+<div><h3>Project</h3><a href="https://github.com/huain12/html-developer-tools" target="_blank" rel="noopener">GitHub Repository</a><a href="https://github.com/huain12" target="_blank" rel="noopener">GitHub Profile</a></div>
+</div><div class="wrap"><p>© 2026 TagScope. Built with pure HTML, CSS and vanilla JavaScript.</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/ads.js"></script>
+</body>
+</html>
